@@ -16,9 +16,6 @@
 
 <br/><br/>
 
-<a href="https://github.com/yadnikis">
-<img src="https://komarev.com/ghpvc/?username=yadnikis&label=PROFILE%20VIEWS&color=00D4FF&style=flat-square" alt="Profile views"/>
-</a>
 
 </div>
 
