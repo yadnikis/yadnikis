@@ -1,6 +1,3 @@
-# 👋 Hi, I'm Yadniki Sonawani
-
-<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Yadniki%20Sonawani&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=GenAI%20Engineer%20%7C%20Agentic%20AI%20%7C%20Intelligent%20Systems&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Yadniki Sonawani"/>
 
@@ -12,8 +9,6 @@
 
 <img src="https://img.shields.io/badge/Role-GenAI%20Software%20Engineer-00D4FF?style=for-the-badge&labelColor=0f2027"/>
 <img src="https://img.shields.io/badge/Experience-2%2B%20Years-8B5CF6?style=for-the-badge&labelColor=0f2027"/>
-<img src="https://img.shields.io/badge/Location-Pune%2C%20India-10B981?style=for-the-badge&labelColor=0f2027"/>
-
 <br/><br/>
 
 
